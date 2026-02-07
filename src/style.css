@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "first";
+  src: url("/fonts/first.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "hand";
+  src: url("/fonts/handwritten.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-image: url("/back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  height: 100vh;
+}
+
+canvas {
+  background: transparent;
+}
+
+
